@@ -1,0 +1,51 @@
+ROWS = 21
+COLS = 21
+TILE_SIZE = 48
+SIDE_PANEL= 300
+SCREEN_WIDTH = COLS * TILE_SIZE
+SCREEN_HEIGHT = ROWS * TILE_SIZE
+FPS = 60
+
+HEALTH = 100
+MONEY = 100
+
+TOTAL_WAVES = 20
+
+BUY_COST = 50
+UPGRADE_COST = 125
+
+KILL_REWARD = 1
+LEVEL_REWARD = 50
+
+
+#turret constants
+ANIMATION_STEPS = 7
+ANIMATION_DELAY = 100
+DAMAGE = 15
+
+#Enemy constants
+SPAWN_COOLDOWN = 450
+
+
+
+WAYPOINTS = [
+    (15, 438),
+    (315, 444),
+    (319, 240),
+    (505, 240),
+    (501, 438),
+    (313, 444),
+    (318, 591),
+    (137, 599),
+    (126, 763),
+    (299, 783),
+    (319, 590),
+    (664, 568),
+    (688, 380),
+    (822, 380),
+    (809, 717),
+    (746, 723),
+    (591, 723),
+    (456, 740),
+    (439, 994)
+]
